@@ -1,0 +1,91 @@
+.page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--color-grey-background);
+}
+
+.pageHeader {
+  background: var(--color-primary);
+  text-align: center;
+  padding: clamp(0.75rem, 2vmin, 1.25rem) var(--space-md);
+  border-bottom: 1px solid #dee2e6;
+  flex-shrink: 0;
+  position: relative;
+  padding-left: clamp(4.5rem, 10vw, 6rem);
+  padding-right: clamp(4.5rem, 10vw, 6rem);
+}
+
+.pageTitle {
+  font-size: clamp(1.1rem, 3vmin, var(--text-medium));
+  font-weight: 800;
+  color: #212529;
+  margin: 0;
+}
+
+.pageSub {
+  font-size: clamp(0.75rem, 1.8vmin, var(--text-small));
+  color: var(--color-running-text);
+  margin: 0.2rem 0 0;
+}
+
+.backBtn {
+  position: absolute;
+  left: var(--space-md);
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: var(--color-grey-background);
+  border: 1px solid #dee2e6;
+  border-radius: var(--radius-md);
+  padding: 0.5rem 0.875rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-running-text);
+  cursor: pointer;
+  min-height: 2.5rem;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.backBtn:hover { background: #e9ecef; }
+.backBtn:active { transform: translateY(-50%) scale(0.98); }
+
+.controls {
+  background: var(--color-primary);
+  border-bottom: 1px solid #dee2e6;
+  padding: clamp(0.5rem, 1.5vmin, 0.875rem) var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  flex-shrink: 0;
+}
+
+.grid {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: calc(var(--space-md) + 0.25rem) var(--space-md) var(--space-md);
+  padding-top: calc(var(--space-md) + 0.75rem);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  align-content: start;
+  justify-items: stretch;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+
+.grid > * {
+  min-width: 0;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--color-running-text);
+  padding: var(--space-xl);
+}

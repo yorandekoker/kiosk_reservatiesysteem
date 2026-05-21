@@ -1,0 +1,130 @@
+.card {
+  background: var(--color-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow var(--transition-base);
+}
+.card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+/* Poster */
+.poster {
+  width: 100%;
+  overflow: hidden;
+}
+
+.card--default,
+.card--large {
+  min-height: clamp(32rem, 58vw, 38rem);
+}
+
+.card--default .poster,
+.card--large .poster {
+  aspect-ratio: 16 / 8.5;
+  min-height: 9.5rem;
+  flex-shrink: 0;
+}
+
+.card--default .body,
+.card--large .body {
+  padding: 1.25rem 1.25rem 1.75rem;
+  gap: 0.5rem;
+}
+
+.card--default .title,
+.card--large .title {
+  font-size: clamp(1.05rem, 2.4vmin, 1.45rem);
+}
+
+.card--default .description,
+.card--large .description {
+  font-size: 1rem;
+}
+
+.card--default .metaItem,
+.card--large .metaItem {
+  font-size: 0.9rem;
+}
+
+.card--default .price,
+.card--large .price {
+  font-size: 1.2rem;
+}
+
+/* Body */
+.body {
+  padding: 1.125rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  flex: 1;
+}
+
+.genre {
+  display: inline-block;
+  align-self: flex-start;
+  background: var(--color-secondary);
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-sm);
+}
+
+.title {
+  font-size: clamp(1rem, 2.2vmin, 1.35rem);
+  line-height: var(--text-medium-small-lh);
+  font-weight: 800;
+  color: var(--color-secondary);
+  margin: 0;
+}
+
+.description {
+  font-size: 0.95rem;
+  line-height: var(--text-small-lh);
+  color: #4f5962;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Meta list */
+.meta {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.875rem;
+  color: #4f5962;
+}
+.metaItem svg { flex-shrink: 0; }
+
+/* Footer */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: var(--space-sm);
+  gap: var(--space-sm);
+}
+
+.price {
+  font-size: 1.125rem;
+  font-weight: 800;
+  color: var(--color-secondary);
+}

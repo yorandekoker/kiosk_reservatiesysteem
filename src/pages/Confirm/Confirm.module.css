@@ -1,0 +1,170 @@
+.page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--color-grey-background);
+}
+
+.pageHeader {
+  background: var(--color-primary);
+  text-align: center;
+  padding: clamp(0.625rem, 1.8vmin, 1rem) var(--space-md);
+  border-bottom: 1px solid #dee2e6;
+  flex-shrink: 0;
+}
+
+.pageTitle {
+  font-size: clamp(1rem, 2.8vmin, var(--text-medium));
+  font-weight: 800;
+  color: #212529;
+  margin: 0;
+}
+
+.pageSub {
+  font-size: clamp(0.7rem, 1.6vmin, var(--text-small));
+  color: var(--color-running-text);
+  margin: 0;
+}
+
+.main {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.card {
+  background: var(--color-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+/* Movie card layout */
+.card:first-child {
+  display: flex;
+  flex-direction: row;
+}
+
+.posterThumb {
+  width: 35%;
+  flex-shrink: 0;
+  min-height: 7rem;
+  overflow: hidden;
+}
+
+.movieInfo {
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex: 1;
+}
+
+.genre {
+  display: inline-block;
+  align-self: flex-start;
+  background: var(--color-secondary);
+  color: var(--color-primary);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-sm);
+}
+
+.movieTitle {
+  font-size: clamp(1rem, 2.2vmin, 1.35rem);
+  font-weight: 800;
+  color: var(--color-secondary);
+  margin: 0;
+}
+
+.director {
+  font-size: 0.875rem;
+  color: #4f5962;
+  margin: 0;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.875rem;
+  color: #4f5962;
+}
+
+.price {
+  font-size: clamp(1rem, 2.5vmin, var(--text-medium));
+  font-weight: 700;
+  color: var(--color-secondary);
+  margin-top: auto;
+}
+
+/* Seats card */
+.cardInner {
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.cardTitle {
+  font-size: clamp(0.875rem, 2vmin, var(--text-medium-small));
+  font-weight: 700;
+  color: #212529;
+  margin: 0;
+}
+
+.seatList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.seatItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.seatName { font-size: var(--text-small); font-weight: 600; color: #212529; display: block; }
+.seatType { font-size: 0.75rem; color: var(--color-running-text); display: block; }
+.seatPrice { font-size: var(--text-small); font-weight: 700; color: #212529; }
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--space-xs);
+  font-size: clamp(0.9rem, 2.2vmin, var(--text-medium-small));
+  font-weight: 600;
+  color: #212529;
+}
+
+.totalAmount {
+  font-size: clamp(1rem, 2.5vmin, var(--text-medium));
+  font-weight: 700;
+  color: var(--color-secondary);
+}
+
+.footer {
+  background: var(--color-primary);
+  border-top: 1px solid #dee2e6;
+  padding: var(--space-md);
+  display: flex;
+  gap: var(--space-sm);
+  flex-shrink: 0;
+}

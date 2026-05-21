@@ -1,0 +1,120 @@
+.home {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-primary);
+  min-height: 0;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-lg);
+  padding: var(--space-xl);
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.title {
+  font-size: clamp(1.5rem, 5vmin, var(--text-large));
+  line-height: var(--text-large-lh);
+  font-weight: 800;
+  color: #212529;
+  text-decoration: underline;
+  text-decoration-color: var(--color-secondary);
+  text-underline-offset: 6px;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: clamp(0.9rem, 2.5vmin, var(--text-medium-small));
+  color: var(--color-running-text);
+  margin: 0;
+}
+
+.illustrationWrap {
+  margin-top: var(--space-lg);
+  padding: clamp(1rem, 4vmin, 2.5rem);
+  background: var(--color-grey-background);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.heroLogo {
+  width: clamp(8rem, 28vmin, 20rem);
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.clapperboard {
+  position: relative;
+  width: clamp(9rem, 28vmin, 17rem);
+  height: clamp(7.5rem, 24vmin, 14.5rem);
+}
+
+.clapperTop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 30%;
+  background: var(--color-secondary);
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  display: flex;
+  overflow: hidden;
+  gap: 6px;
+  padding: 0 6px;
+}
+
+.stripe {
+  flex: 1;
+  background: var(--color-primary);
+  transform: skewX(-18deg);
+  opacity: 0.88;
+}
+
+.armWrap {
+  position: absolute;
+  top: -12%;
+  left: 8%;
+  width: 12%;
+  height: 28%;
+  background: var(--color-secondary);
+  border-radius: var(--radius-sm);
+  transform: rotate(-15deg);
+  transform-origin: bottom center;
+}
+
+.clapperBody {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 74%;
+  background: var(--color-secondary);
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: var(--space-sm);
+}
+
+.reel {
+  width: 33%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.3);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.footer {
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  padding: 0 0 var(--space-md);
+}

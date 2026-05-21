@@ -1,0 +1,80 @@
+[
+  {
+    "id": "mov-001",
+    "title": "Fight Club",
+    "director": "David Fincher",
+    "description": "Een tijdloze klassieker van David Fincher over identiteit en maatschappelijke rebellie.",
+    "genre": "Drama",
+    "date": "2026-04-20",
+    "time": "18:30",
+    "venueId": "venue-1",
+    "availableSeats": 24,
+    "totalSeats": 100,
+    "price": 11
+  },
+  {
+    "id": "mov-002",
+    "title": "Fight Club",
+    "director": "David Fincher",
+    "description": "Een tijdloze klassieker van David Fincher over identiteit en maatschappelijke rebellie.",
+    "genre": "Drama",
+    "date": "2026-04-20",
+    "time": "20:30",
+    "venueId": "venue-1",
+    "availableSeats": 28,
+    "totalSeats": 100,
+    "price": 11
+  },
+  {
+    "id": "mov-003",
+    "title": "Interstellar",
+    "director": "Christopher Nolan",
+    "description": "Een episch ruimtevaartavontuur dat de grenzen van tijd en ruimte verkent.",
+    "genre": "Sci-Fi",
+    "date": "2026-04-21",
+    "time": "20:00",
+    "venueId": "venue-2",
+    "availableSeats": 55,
+    "totalSeats": 120,
+    "price": 13
+  },
+  {
+    "id": "mov-004",
+    "title": "Interstellar",
+    "director": "Christopher Nolan",
+    "description": "Een episch ruimtevaartavontuur dat de grenzen van tijd en ruimte verkent.",
+    "genre": "Sci-Fi",
+    "date": "2026-04-22",
+    "time": "15:00",
+    "venueId": "venue-2",
+    "availableSeats": 40,
+    "totalSeats": 120,
+    "price": 13
+  },
+  {
+    "id": "mov-005",
+    "title": "The Godfather",
+    "director": "Francis Ford Coppola",
+    "description": "De definitieve maffia-saga die het gangstergenre voor altijd veranderde.",
+    "genre": "Crime",
+    "date": "2026-04-22",
+    "time": "19:00",
+    "venueId": "venue-1",
+    "availableSeats": 12,
+    "totalSeats": 100,
+    "price": 11
+  },
+  {
+    "id": "mov-006",
+    "title": "The Godfather",
+    "director": "Francis Ford Coppola",
+    "description": "De definitieve maffia-saga die het gangstergenre voor altijd veranderde.",
+    "genre": "Crime",
+    "date": "2026-04-23",
+    "time": "20:00",
+    "venueId": "venue-1",
+    "availableSeats": 35,
+    "totalSeats": 100,
+    "price": 11
+  }
+]

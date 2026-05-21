@@ -1,0 +1,56 @@
+.filterbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.filterIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  background: var(--color-primary);
+  border: 1px solid #dee2e6;
+  border-radius: var(--radius-md);
+  color: var(--color-running-text);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all var(--transition-fast);
+}
+
+.filterIcon.active,
+.filterIcon:hover {
+  background: var(--color-secondary);
+  border-color: var(--color-secondary);
+  color: var(--color-primary);
+}
+
+.chips {
+  display: flex;
+  gap: var(--space-xs);
+  overflow-x: auto;
+  scrollbar-width: none;
+  flex: 1;
+}
+.chips::-webkit-scrollbar { display: none; }
+
+.chip {
+  padding: 0.5rem 0.875rem;
+  border-radius: 100px;
+  border: 1px solid #dee2e6;
+  background: var(--color-primary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-running-text);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+  min-height: 2.25rem;
+}
+
+.chipActive {
+  background: var(--color-secondary);
+  border-color: var(--color-secondary);
+  color: var(--color-primary);
+}

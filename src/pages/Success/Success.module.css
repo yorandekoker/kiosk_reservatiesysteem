@@ -1,0 +1,183 @@
+.page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--color-grey-background);
+}
+
+.pageHeader {
+  background: var(--color-primary);
+  padding: clamp(0.625rem, 1.8vmin, 1rem) var(--space-md);
+  border-bottom: 1px solid #dee2e6;
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  flex-shrink: 0;
+}
+
+.checkIcon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: var(--color-available);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.pageTitle {
+  font-size: clamp(0.9rem, 2.5vmin, var(--text-medium-small));
+  font-weight: 800;
+  color: #212529;
+  margin: 0;
+}
+
+.pageSub {
+  font-size: clamp(0.7rem, 1.6vmin, 0.8125rem);
+  color: var(--color-running-text);
+  margin: 0;
+}
+
+.main {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-md);
+}
+
+/* Ticket */
+.ticket {
+  background: var(--color-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.ticketHeader {
+  background: var(--color-secondary);
+  color: var(--color-primary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-sm) var(--space-md);
+}
+
+.cinemaName {
+  font-size: clamp(0.875rem, 2.2vmin, var(--text-medium-small));
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.genre {
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: rgba(255,255,255,0.2);
+  padding: 0.2rem 0.625rem;
+  border-radius: 100px;
+}
+
+.ticketBody {
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.movieTitle {
+  font-size: clamp(1.1rem, 3vmin, var(--text-medium));
+  font-weight: 700;
+  color: #212529;
+  margin: 0;
+}
+
+.director {
+  font-size: 0.875rem;
+  color: var(--color-running-text);
+  margin: 0;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  border-top: 1px solid #f0f0f0;
+  padding-top: var(--space-sm);
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-sm);
+}
+
+.detailRow dt {
+  font-size: clamp(0.75rem, 1.8vmin, var(--text-small));
+  color: var(--color-running-text);
+}
+
+.detailRow dd {
+  font-size: clamp(0.75rem, 1.8vmin, var(--text-small));
+  font-weight: 600;
+  color: #212529;
+  text-align: right;
+  margin: 0;
+}
+
+.totalPrice {
+  font-size: clamp(1rem, 2.5vmin, var(--text-medium-small)) !important;
+  color: var(--color-secondary) !important;
+  font-weight: 700 !important;
+}
+
+/* Tear line */
+.tearLine {
+  display: flex;
+  align-items: center;
+  height: 1.5rem;
+  background: var(--color-grey-background);
+  position: relative;
+  margin: 0;
+}
+
+.notchLeft,
+.notchRight {
+  width: 1.5rem;
+  height: 1.5rem;
+  background: var(--color-grey-background);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.notchLeft  { margin-left: -0.75rem; }
+.notchRight { margin-right: -0.75rem; }
+
+.dashes {
+  flex: 1;
+  border-top: 2px dashed #dee2e6;
+  margin: 0 var(--space-xs);
+}
+
+.ticketFooter {
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.qrHint {
+  font-size: 0.75rem;
+  color: var(--color-running-text);
+  margin: 0;
+}
+
+.footer {
+  background: var(--color-primary);
+  border-top: 1px solid #dee2e6;
+  padding: var(--space-md);
+  flex-shrink: 0;
+}

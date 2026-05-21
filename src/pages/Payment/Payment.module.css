@@ -1,0 +1,167 @@
+.page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--color-grey-background);
+}
+
+.pageHeader {
+  background: var(--color-primary);
+  text-align: center;
+  padding: clamp(0.625rem, 1.8vmin, 1rem) var(--space-md);
+  border-bottom: 1px solid #dee2e6;
+  flex-shrink: 0;
+}
+
+.pageTitle {
+  font-size: clamp(1rem, 2.8vmin, var(--text-medium));
+  font-weight: 800;
+  color: #212529;
+  margin: 0;
+}
+
+.pageSub {
+  font-size: clamp(0.7rem, 1.6vmin, var(--text-small));
+  color: var(--color-running-text);
+  margin: 0;
+}
+
+.main {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  align-items: center;
+}
+
+/* Movie card */
+.movieCard {
+  background: var(--color-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  display: flex;
+  width: 100%;
+}
+
+.posterThumb {
+  width: 35%;
+  flex-shrink: 0;
+  min-height: 7rem;
+  overflow: hidden;
+}
+
+.movieInfo {
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex: 1;
+}
+
+.genre {
+  display: inline-block;
+  align-self: flex-start;
+  background: var(--color-secondary);
+  color: var(--color-primary);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-sm);
+}
+
+.movieTitle {
+  font-size: clamp(1rem, 2.2vmin, 1.35rem);
+  font-weight: 800;
+  color: var(--color-secondary);
+  margin: 0;
+}
+
+.director { font-size: 0.875rem; color: #4f5962; margin: 0; }
+
+.meta { display: flex; flex-direction: column; gap: 0.2rem; }
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.875rem;
+  color: #4f5962;
+}
+
+.price {
+  font-size: clamp(1rem, 2.5vmin, var(--text-medium));
+  font-weight: 800;
+  color: var(--color-secondary);
+  margin-top: auto;
+}
+
+/* Spinner section */
+.spinnerWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+}
+
+.stepText {
+  font-size: var(--text-small);
+  color: var(--color-running-text);
+  text-align: center;
+  min-height: 1.5rem;
+}
+
+.done .stepText { color: var(--color-available); font-weight: 600; }
+
+.checkmark {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  background: var(--color-available);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* Footer matching Figma order screen */
+.footer {
+  background: var(--color-primary);
+  border-top: 1px solid #dee2e6;
+  padding: var(--space-md);
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  flex-shrink: 0;
+}
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: var(--color-grey-background);
+  border: 1px solid #dee2e6;
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.875rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-running-text);
+  cursor: pointer;
+  white-space: nowrap;
+  min-height: 2.5rem;
+  transition: background var(--transition-fast);
+}
+.backBtn:hover { background: #e9ecef; }
+
+.homeHint {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+.homeHint strong { font-size: var(--text-small); color: #212529; }
+.homeHint span   { font-size: 0.75rem; color: var(--color-running-text); }

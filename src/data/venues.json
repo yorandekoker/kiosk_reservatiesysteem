@@ -1,0 +1,34 @@
+[
+  {
+    "id": "venue-1",
+    "name": "Zaal 1",
+    "rows": [
+      { "row": "Rij 1", "totalSeats": 13, "aisleAfter": 6 },
+      { "row": "Rij 2", "totalSeats": 13, "aisleAfter": 6 },
+      { "row": "Rij 3", "totalSeats": 13, "aisleAfter": 6 },
+      { "row": "Rij 4", "totalSeats": 13, "aisleAfter": 6 },
+      { "row": "Rij 5", "totalSeats": 13, "aisleAfter": 6 },
+      { "row": "Rij 6", "totalSeats": 13, "aisleAfter": 6 },
+      { "row": "Rij 7", "totalSeats": 13, "aisleAfter": 6 },
+      { "row": "Rij 8", "totalSeats": 13, "aisleAfter": 6 },
+      { "row": "Rij 9", "totalSeats": 13, "aisleAfter": 6 },
+      { "row": "Rij 10", "totalSeats": 13, "aisleAfter": 6 }
+    ],
+    "price": 11
+  },
+  {
+    "id": "venue-2",
+    "name": "Zaal 2",
+    "rows": [
+      { "row": "Rij 1", "totalSeats": 15, "aisleAfter": 7 },
+      { "row": "Rij 2", "totalSeats": 15, "aisleAfter": 7 },
+      { "row": "Rij 3", "totalSeats": 15, "aisleAfter": 7 },
+      { "row": "Rij 4", "totalSeats": 15, "aisleAfter": 7 },
+      { "row": "Rij 5", "totalSeats": 15, "aisleAfter": 7 },
+      { "row": "Rij 6", "totalSeats": 15, "aisleAfter": 7 },
+      { "row": "Rij 7", "totalSeats": 15, "aisleAfter": 7 },
+      { "row": "Rij 8", "totalSeats": 15, "aisleAfter": 7 }
+    ],
+    "price": 13
+  }
+]

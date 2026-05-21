@@ -1,0 +1,32 @@
+.returnCard {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  background: var(--color-primary);
+  border: 1px solid #dee2e6;
+  border-radius: var(--radius-lg);
+  padding: var(--space-sm) var(--space-md);
+}
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: var(--color-grey-background);
+  border: 1px solid #dee2e6;
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.875rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-running-text);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+  min-height: 2.5rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.backBtn:hover { background: #e9ecef; }
+
+.info { display: flex; flex-direction: column; gap: 0.15rem; }
+.title { font-size: 0.95rem; font-weight: 800; color: var(--color-secondary); }
+.datetime { font-size: 0.875rem; color: #4f5962; }
